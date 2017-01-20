@@ -1,4 +1,4 @@
-# for Russian docs - click here#
+# for Russian docs# - [click here](https://github.com/night-ghost/minimosd-extra/wiki/Введение)
 
 
 # Introduction #
