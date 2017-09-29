@@ -1,4 +1,4 @@
-# for Russian docs# - [click here](https://github.com/night-ghost/minimosd-extra/wiki/Введение)
+# for Russian docs# - [click here](http://www.ykoctpa.ru/wiki/minimosd-instrukciya-po-nastrojke-i-ekspluatacii/)
 
 
 # Introduction #
