@@ -2,4 +2,5 @@ It is possible to use the MinimOSD as a pass through port to operate a 3 camera 
 
 In the following example please note that we are using 3 cameras and that camera 1 requires a 12v feed while cameras 2 & 3 require only 5 volts.  DO NOT attempt to feed 12v to a camera such as a GoPro or the magic smoke will make an appearance! Also note that the + positive pins on the video switcher are interconnected and therefore do not connect different voltages to the switcher itself!
 
-Click to see the layout diagram for more information --> [Diagram](https://www.dropbox.com/s/7t5irdafosq8ahv/3_Cam_Video_Swticher.jpg?dl=0)
+Click to see the layout diagram for more information --> 
+![Diagram](http://apmloganalyser.x10host.com/Documentation/3_Cam_Video_Swticher.jpg)
